@@ -1,0 +1,22 @@
+﻿@page "/"
+@rendermode InteractiveServer
+<PageTitle>Главная</PageTitle>
+
+
+<div style="display: flex; justify-content: space-between">
+    <Asaid></Asaid> 
+    
+    <div style="width: 75%; display: flex; flex-direction: column; justify-content: space-between">
+        <Header></Header>
+        <Banner></Banner>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 20px;">
+            @for (int i = 0; i < 6; i++)
+            {
+                <Card Title="Card" ButtonText=""/>
+            }
+        </div>
+        <Footer></Footer>
+    </div>
+</div>
+
+
